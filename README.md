@@ -6,25 +6,24 @@ In the Android app, open **Tools & settings → Support → User manual (PDF)** 
 
 | Language | PDF |
 |---|---|
-| English | [User guide](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide.pdf) |
-| Arabic · العربية | [دليل المستخدم](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-ar.pdf) |
-| Urdu · اردو | [صارف کی رہنما کتاب](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-ur.pdf) |
-| Indonesian · Bahasa Indonesia | [Panduan pengguna](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-id.pdf) |
-| Turkish · Türkçe | [Kullanım kılavuzu](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-tr.pdf) |
-| French · Français | [Guide d’utilisation](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-fr.pdf) |
-| Spanish · Español | [Guía de uso](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-es.pdf) |
-| Bengali · বাংলা | [ব্যবহার নির্দেশিকা](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-bn.pdf) |
-| German · Deutsch | [Benutzerhandbuch](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-de.pdf) |
-| Persian · فارسی | [راهنمای کاربر](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-fa.pdf) |
-| Hindi · हिन्दी | [उपयोगकर्ता मार्गदर्शिका](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-hi.pdf) |
-| Italian · Italiano | [Guida all’uso](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-it.pdf) |
-| Japanese · 日本語 | [ユーザーガイド](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-ja.pdf) |
-| Korean · 한국어 | [사용자 가이드](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-ko.pdf) |
-| Malay · Bahasa Melayu | [Panduan pengguna](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-ms.pdf) |
-| Dutch · Nederlands | [Gebruikershandleiding](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-nl.pdf) |
-| Portuguese · Português | [Guia de utilização](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-pt.pdf) |
-| Russian · Русский | [Руководство пользователя](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-ru.pdf) |
-| Thai · ไทย | [คู่มือผู้ใช้](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-th.pdf) |
-| Simplified Chinese · 简体中文 | [用户指南](https://github.com/Bahaahamza/quran-user-guide/releases/latest/download/Quran-user-guide-zh-Hans.pdf) |
+| English | [User guide](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide.pdf) |
+| Arabic · العربية | [دليل المستخدم](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-ar.pdf) |
+| Urdu · اردو | [صارف کی رہنما کتاب](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-ur.pdf) |
+| Indonesian · Bahasa Indonesia | [Panduan pengguna](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-id.pdf) |
+| Turkish · Türkçe | [Kullanım kılavuzu](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-tr.pdf) |
+| French · Français | [Guide d’utilisation](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-fr.pdf) |
+| Spanish · Español | [Guía de uso](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-es.pdf) |
+| Bengali · বাংলা | [ব্যবহার নির্দেশিকা](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-bn.pdf) |
+| German · Deutsch | [Benutzerhandbuch](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-de.pdf) |
+| Persian · فارسی | [راهنمای کاربر](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-fa.pdf) |
+| Hindi · हिन्दी | [उपयोगकर्ता मार्गदर्शिका](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-hi.pdf) |
+| Italian · Italiano | [Guida all’uso](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-it.pdf) |
+| Japanese · 日本語 | [ユーザーガイド](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-ja.pdf) |
+| Korean · 한국어 | [사용자 가이드](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-ko.pdf) |
+| Malay · Bahasa Melayu | [Panduan pengguna](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-ms.pdf) |
+| Dutch · Nederlands | [Gebruikershandleiding](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-nl.pdf) |
+| Portuguese · Português | [Guia de utilização](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-pt.pdf) |
+| Russian · Русский | [Руководство пользователя](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-ru.pdf) |
+| Thai · ไทย | [คู่มือผู้ใช้](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-th.pdf) |
+| Simplified Chinese · 简体中文 | [用户指南](https://raw.githubusercontent.com/Bahaahamza/quran-user-guide/main/Quran-user-guide-zh-Hans.pdf) |
 
-[Browse earlier editions and release notes](https://github.com/Bahaahamza/quran-user-guide/releases)
