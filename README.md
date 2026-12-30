@@ -1,6 +1,6 @@
 # Quran for Android · User manuals
 
-Choose a language to download the latest PDF. Each guide covers 30 topics in 32 pages, with a linked contents page and screenshots.
+Choose a language to download the latest PDF. Each guide covers 32 topics in 34 pages, with a linked contents page and screenshots.
 
 In the Android app, open **Tools & settings → Support → User manual (PDF)** to get the guide in your app language. An internet connection is required. If you saved an older copy, use the link again for the latest edition.
 
